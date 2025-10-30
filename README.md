@@ -1,5 +1,5 @@
 # Binance Futures Order Bot 
-# -by Ayushman Panda
+##                  -by Ayushman Panda
 
 ## Overview
 A simple Python project to place **Market**, **Limit**, and **Advanced (OCO, TWAP)** orders on the **Binance Futures Testnet (USDT-M)**.
